@@ -1,0 +1,8 @@
+services:
+  vexera-security-benchmark:
+    build:
+      context: ./vexera_security_benchmark
+    ports:
+      - "8088:8080"
+    environment:
+      PORT: "8080"
